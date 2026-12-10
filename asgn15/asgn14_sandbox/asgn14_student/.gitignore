@@ -1,0 +1,6 @@
+.DS_Store
+Thumbs.db
+.env
+db_credentials.php
+vendor/
+node_modules/
